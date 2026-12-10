@@ -56,6 +56,9 @@ screenshots/
 # Bundles del examen del motor de Automatización (scripts/probar-automatizacion.mjs)
 .preview-automatizacion/
 
+# Capturas y reporte.json del arnés de navegador (scripts/probar-navegador-automatizacion.mjs)
+.preview-automatizacion-navegador/
+
 # Fuentes 3D del modo Automatización: los .glb y .blend pesan decenas de MB
 # y git guarda cada versión para siempre. Se renderizan a PNG y ESO se
 # versiona; el modelo vive fuera del repo (ver Images/automatizacion/LEEME.md).

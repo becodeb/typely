@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 2,
+  "lado": 2,
+  "celdas": [
+    { "etapa": 0, "variante": null, "restanteMs": 0 },
+    { "etapa": 0, "variante": null, "restanteMs": 0 },
+    { "etapa": 3, "variante": "punta", "restanteMs": 0 },
+    { "etapa": 0, "variante": null, "restanteMs": 0 }
+  ],
+  "programa": [
+    { "id": "fixture-v2-defA", "type": "def", "rutina": "A", "body": [{ "id": "fixture-v2-h", "type": "harvest" }] },
+    { "id": "fixture-v2-callA", "type": "call", "rutina": "A" }
+  ],
+  "saldos": { "punta": 20, "racimo": 0, "prisma": 0, "estrella": 0 },
+  "mejoras": { "rutinas": 1, "capacidad": 1 },
+  "acumulado": 0,
+  "relojMs": 0,
+  "mejorTasa": 0
+}

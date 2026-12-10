@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "lado": 1,
+  "celdas": [{ "etapa": 3, "variante": "punta", "restanteMs": 0 }],
+  "programa": [],
+  "saldo": 5,
+  "acumulado": 0,
+  "relojMs": 0,
+  "mejorTasa": 0
+}
